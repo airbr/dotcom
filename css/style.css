@@ -84,7 +84,7 @@ textarea {
    ========================================================================== */
 
 body {
-  background-color: #9eebcf;
+  background-color: whitesmoke;
   font: 1.25em sans-serif;
   text-align: left;
   padding: 20px;
@@ -93,7 +93,7 @@ body {
 }
 
 body {
-  max-width: 65ch;
+  max-width: 75ch;
   margin-inline: auto;
 }
 
