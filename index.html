@@ -23,6 +23,7 @@
 </head>
 
 <body>
+  <a href="#main">Skip to main content</a>
   <header>
   <nav>
     <ul class="main-nav">
@@ -32,27 +33,28 @@
     </ul>
   </nav>
   </header>  
-  <main>  
+  <main id="main">
   <h1>Morgan Murrah.</h1>
-  <img class="dither" width="250" height="250" src="/img/headshot-dithered.svg" alt="retro style portrait of Morgan Murrah" >
+  <img class="dither" width="250" height="250" src="/img/headshot-dithered.svg" alt="Morgan Murrah in a retro styled portrait of commonly used profile portrait across many mediums. He presents as a middle-aged man smiling and wearing a black t-shirt and thick framed glasses." >
   <p class="lead">Welcome to my simple website. This web page is designed to work for people on low bandwidth connections as well as super fast connections. Also, no email client is required to send a brief text message as there is a secondary option below:</p>
   <p>My email is morgan@morganwebdev.com, this domain.</p>  
-  <hr>
     <h2>Get in touch</h2>    
-    <form class="contact-form" name="new-form" method="POST" data-netlify="true">
+    <form id="contact-form" class="contact-form" name="new-form" method="POST" data-netlify="true" novalidate>
   
-        <label for="name">Your Name (required): <input id="name" type="text" name="name" autocomplete="name" required ></label>
-
-  
-        <label for="email">Your Email (required): <input id="email" type="email" name="email" autocomplete="email" required></label>
-
-        <label for="message">Message (required): <textarea id="message" name="message" autocomplete="off" required></textarea></label>
-
+        <label for="name">Your Name (required): <input id="name" type="text" name="name" autocomplete="name" maxlength="71" required aria-required="true" aria-invalid="false" aria-describedby="nameHint nameError"></label>
+        <span id="nameHint" class="hint">An alias I'd know or recognize is fine.</span>
+        <span id="nameError" class="error-message" aria-live="polite"></span>
+        <label for="email">Your Email (required): <input id="email" type="email" name="email" autocomplete="email" maxlength="101" required aria-required="true" aria-invalid="false" aria-describedby="emailError"></label>
+        <span id="emailError" class="error-message" aria-live="polite"></span>
+        <label for="message">Message (required): <textarea id="message" name="message" autocomplete="off" maxlength="501" required aria-required="true" aria-invalid="false" aria-describedby="messageHint messageError"></textarea></label>
+        <span id="messageHint" class="hint">I'd love to hear from you.</span>
+        <span id="messageError" class="error-message" aria-live="polite"></span>
         <button type="submit">Send</button>
  
     </form>
     <p>Thank you and have a great day! - Beau Morgan Murrah, 2026, WA State USA.</p>  
 </main>
+<script src="/js/app.js"></script>
 </body>
 
 </html>

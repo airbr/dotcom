@@ -127,11 +127,16 @@ body {
   max-width: 100%;
 }
 
-.contact-form > * {
+.contact-form > *:not(span) {
   padding: 8px;
   display: flex;
   justify-content: space-between;
   flex-direction: column;
+}
+
+.contact-form > span:empty {
+  height: 0;
+  min-height: 0;
 }
 
 .contact-form input {
@@ -197,6 +202,20 @@ button:focus-visible, input:focus-visible, textarea:focus-visible {
 button:active {
   transform: scale(.99);
 }
+
+/* Tie error styling directly to the ARIA state */
+input[aria-invalid="true"] {
+  border-color: #b30000;
+  background-color: #fff5f5;
+}
+
+.error-message {
+  color: #b30000; /* High-contrast dark red */
+  font-weight: 600;
+  margin-top: 0.35rem;
+  min-height: 1.25em;
+}
+
 /* ==========================================================================
    Helper classes
    ========================================================================== */
