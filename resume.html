@@ -46,7 +46,7 @@
 
             margin: 0 auto;
 
-            padding: 24px;
+            padding: 8px;
 
         }
 
@@ -187,7 +187,8 @@
         }
 
         @media print {
-            nav {
+            header {
+                height: 0;
                 display: none !important;
             }
         }
@@ -196,6 +197,7 @@
 </head>
 
 <body>
+<header>
   <a href="#main">Skip to main content</a>
   <nav>
     <ul class="main-nav">
@@ -203,7 +205,8 @@
       <li><a href="/resume.html">Recent Resume</a></li>
       <li><a href="https://github.com/airbr">Open Source work on GitHub</a></li>
     </ul>
-  </nav>    
+  </nav>
+</header>          
 <main id="main">
     <h1>Morgan Murrah</h1>
     
