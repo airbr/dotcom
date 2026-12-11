@@ -92,3 +92,5 @@ form.addEventListener('submit', (event) => {
     invalidField.input.focus();
   }
 });
+// Only turn off native validation if this JS file loads i.e JS is not disabled
+form.setAttribute('novalidate', '');
